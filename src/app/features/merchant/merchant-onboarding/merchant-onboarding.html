@@ -1,0 +1,47 @@
+<h2>Merchant Onboarding</h2>
+
+<div class="form-container">
+  <form (ngSubmit)="createMerchant()">
+    <div>
+      <label>Business Name</label>
+      <input type="text" [(ngModel)]="merchant.businessName" name="businessName" />
+    </div>
+
+    <br />
+
+    <div>
+      <label>Business Category</label>
+      <input type="text" [(ngModel)]="merchant.businessCategory" name="businessCategory" />
+    </div>
+
+    <br />
+
+    <div>
+      <label>Email</label>
+      <input type="email" [(ngModel)]="merchant.email" name="email" />
+    </div>
+
+    <br />
+
+    <div>
+      <label>Phone</label>
+      <input type="text" [(ngModel)]="merchant.phone" name="phone" />
+    </div>
+
+    <br />
+
+    <div>
+      <label>Settlement Preference</label>
+      <select [(ngModel)]="merchant.settlementPreference" name="settlementPreference">
+        <option value="">Select</option>
+        <option value="T+1">T+1</option>
+        <option value="T+2">T+2</option>
+        <option value="T+3">T+3</option>
+      </select>
+    </div>
+
+    <br />
+
+    <button type="submit">Create Merchant</button>
+  </form>
+</div>

@@ -1,0 +1,16 @@
+.history-table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.history-table th {
+  background: #1e293b;
+  color: white;
+}
